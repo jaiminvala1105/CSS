@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            text-align: center;
+            background-color: orange;
+            
+        }
+        .parent{
+            width: 100%;
+            height: 100vh;
+            border: 2px solid blue;
+            display: grid;
+            gap: 10px;
+            grid-template-columns: repeat(3, auto);
+            grid-template-rows: repeat(4, auto);
+            grid-template-areas: 
+                "header header header"
+                "aside section section"
+                "aside main main"
+                "footer footer footer";
+        }
+        .box{
+            padding: 20px;
+            border: 2px solid rgb(0, 0, 0);
+            line-height: 100px;
+        }
+        #box1{
+            grid-area: header;
+            background-color: greenyellow;
+        }
+        #box2{
+            grid-area: aside;
+            background-color: skyblue;
+        }
+        #box3{
+            grid-area: section;
+            background-color: yellow;
+        }
+        #box4{
+            grid-area: main;
+            background-color: pink;
+        }
+        #box5{
+            grid-area: footer;
+            background-color: aquamarine;
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="box" id="box1">Header</div>
+        <div class="box" id="box2">Aside</div>
+        <div class="box" id="box3">Section</div>
+        <div class="box" id="box4">Main</div>
+        <div class="box" id="box5">Footer</div>
+    </div>
+</body>
+</html>

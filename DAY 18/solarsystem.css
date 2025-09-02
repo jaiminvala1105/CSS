@@ -1,0 +1,173 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    background-color: blue;
+    background-image: url(../assets/star.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.sun{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-image: url(./Sun.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 125%;
+    position: absolute;
+}
+.planet{
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.mercury-orbit{
+    width: 250px;
+    height: 250px;
+    /* border: 1px solid white; */
+    border-radius: 50%;
+    position: absolute;
+    animation: orbit 5s linear infinite;
+}
+#mercury{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-image: url(./Mercury.jpg);
+    transform: translate(-5px,50px);
+    background-size: 110%;
+}
+.venus-orbit{
+    width: 380px;
+    height: 380px;
+    /* border: 1px solid white; */
+    border-radius: 50%;
+    animation: orbit 8s linear infinite;
+    position: absolute;
+}
+#venus{
+    width: 70px;
+    height: 70px;
+    /* border: 1px solid white; */
+    background-image: url(./Venus.jpg);
+    border-radius: 50%;
+    background-size: 110%;
+    transform: translate(50px);
+    }
+    .earth-orbit{
+        width: 525px;
+        height: 525px;
+        /* border: 1px solid white; */
+        border-radius: 50%;
+        animation: orbit 11s linear infinite;
+        position: absolute;
+    }
+    #earth{
+        width: 90px;
+        height: 90px;
+        background-image: url(./Earth.jpg);
+        background-size: 220%;
+        border-radius: 50%;
+        transform: translate(50px);
+    }
+    .mars-orbit{
+        width: 720px;
+        height: 720px;
+        /* border: 1px solid white; */
+        border-radius: 50%;
+        animation: orbit 14s linear infinite;
+        position: absolute;
+    }
+    #mars{
+        width: 60px;
+        height: 60px;
+        /* border: 1px solid white; */
+        background-image: url(./Mars.jpg);
+        border-radius: 50%;
+        background-size: 210%;
+        transform: translate(170px,5px);
+    }
+    .jupiter-orbit{
+        width: 980px;
+        height: 980px;
+        /* border: 1px solid white; */
+        border-radius: 50%;
+        animation: orbit 17s linear infinite;
+        position: absolute;
+    }
+    #jupiter{
+        width: 150px;
+        height: 150px;
+        /* border: 1px solid white; */
+        background-image: url(./Jupitar.jpg);
+        border-radius: 50%;
+        background-size: 280%;
+        transform: translate(200px,-20px);
+    }
+    .saturn-orbit{
+        width: 1270px;
+        height: 1270px;
+        /* border: 1px solid white; */
+        border-radius: 50%;
+        animation: orbit 21s linear infinite;
+        position: absolute;
+    }
+    #saturn{
+        width: 130px;
+        height: 130px;
+        /* border: 1px solid white; */
+        background-image: url(./Saturn.jpg);
+        background-size: 420px;
+        border-radius: 50%;
+        transform: translate(270px,10px);
+    }
+    .uranus-orbit{
+        width: 1550px;
+        height: 1550px;
+        /* border: 1px solid white; */
+        border-radius: 50%;
+        animation: orbit 24s linear infinite;
+        position: absolute;
+    }
+    #uranus{
+        width: 120px;
+        height: 120px;
+        /* border: 1px solid white; */
+        background-image: url(./Uranus.jpg);
+        border-radius: 50%;
+        transform: translate(400px);
+        background-size:390px;
+    }
+    .neptune-orbit{
+        width: 1800px;
+        height: 1800px;
+        /* border: 1px solid white; */
+        border-radius: 50%;
+        animation: orbit 27s linear infinite;
+    }
+    #neptune{
+        width: 110px;
+        height: 110px;
+        /* border: 1px solid white; */
+        background-image: url(./Neptune.jpg);
+        border-radius: 50%;
+        transform: translate(400px,60px);
+        background-size: 340px;
+    }
+@keyframes orbit {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}

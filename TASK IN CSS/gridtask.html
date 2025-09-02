@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Galleria – Grid Layout Only</title>
+    <style>
+     
+      * {
+        padding: 0px;
+        margin: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+      .topbar {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        align-items: center;
+        padding: 24px;
+        border-bottom: 1px solid #eee;
+      }
+      
+      h1{
+        font-weight: 800;
+        background-color: cadetblue;
+      }
+      .gallery {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(6, 200px);
+        gap: 24px;
+        padding: 24px;
+        background-color: aqua;
+      }
+      .cell {
+        background-size: cover;
+        background-position: center;
+        color: white;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        font-size: 14px;
+        text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+      }
+
+     
+      .s1 {
+        background-image: url('https://cdn.pixabay.com/photo/2015/12/15/05/43/starry-night-1093721_960_720.jpg');
+        grid-column: 1;
+        grid-row: 1;
+        border-radius: 10px;
+        border: 4px dashed white;
+      } 
+      .s2 {
+        background-image: url('https://upload.wikimedia.org/wikipedia/commons/d/d7/Meisje_met_de_parel.jpg');
+        grid-column: 2;
+        grid-row: 1 /span 2;
+        border-radius: 10px;
+        border: 4px dashed white;
+      } 
+      .s3 {
+        background-image: url('https://upload.wikimedia.org/wikipedia/en/7/74/PicassoGuernica.jpg');
+        grid-column: 3;
+        grid-row: 1 ;
+        border-radius: 10px;
+        border: 4px dashed white;
+      }
+      .s4 {
+        background-image: url('https://thumbs.dreamstime.com/b/paris-france-andre-jacquemart-museum-penitent-magdalene-oil-canvas-painted-artemisia-gentileschi-heroine-art-370907321.jpg');
+        grid-column: 4;
+        grid-row: 1;
+        border-radius: 10px;
+        border: 4px dashed white;
+      } 
+
+      .s5 {
+        background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe1AoTR71gz5ZUQ-JI2MHpRkcbKhYJCDLbzVFMqnaVu9N9DKM&s');
+        grid-column: 1;
+        grid-row: 2;
+        border-radius: 10px;
+        border: 4px dashed white;
+      } 
+      .s7 {
+        background-image: url('https://hips.hearstapps.com/hmg-prod/images/vincent_van_gogh_self_portrait_painting_musee_dorsay_via_wikimedia_commons_promojpg.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*');
+        grid-column: 3;
+        grid-row: 2 / span 2;
+        border-radius: 10px;
+        border: 4px dashed white;
+      } 
+      .s8 {
+        background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmBh1Xf2pLJXJINJOp8REK06uQhFjKQBfChA&s');
+        grid-column: 4;
+        grid-row: 2;
+        border-radius: 10px;
+        border: 4px dashed white;
+      } 
+
+      .s9 {
+        background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2ByBETaLfwaWrv2BkbRniToA5Ud0f1WDIh7vUne4_RRHmk3I&s');
+        grid-column: 1;
+        grid-row: 3 / span 2;
+        border-radius: 10px;
+        border: 4px dashed white;
+      } 
+      .s10 {
+        background-image: url('https://upload.wikimedia.org/wikipedia/commons/a/a5/Tsunami_by_hokusai_19th_century.jpg');
+        grid-column: 2;
+        grid-row: 3;
+        border-radius: 10px;
+        border: 4px dashed white;
+      }
+      .s11 {
+        background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUKGkeFmZ6cumd-M2vTnrKFcwSrA_xUC8URIzw7c_s9VsA63oM&s');
+        grid-column: 4;
+        grid-row: 3/span 2;
+        border-radius: 10px;
+        border: 4px dashed white;
+      } 
+
+      .s12 {
+        background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREUSaCJqA596heMVF1J4fAizrXrAVK_OV-8g&s');
+        grid-column: 2;
+        grid-row: 4;
+        border-radius: 10px;
+        border: 4px dashed white;
+      } 
+      .s13 {
+        background-image: url('https://artincontext.org/wp-content/uploads/2022/05/Jan-van-Eyck-Arnolfini-Portrait.jpg');
+        grid-column: 2;
+        grid-row: 5;
+        border-radius: 10px;
+        background-repeat: no-repeat;
+        background-size: cover;
+        border: 4px dashed white;
+        border: 4px dashed white;
+      } 
+      .s14 {
+        background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHa9vTzBPLqnpkWVQ0nViYceFCEJ_8OU2gNg&s');
+        grid-column: 1;
+        grid-row: 5;
+        border-radius: 10px;
+        border: 4px dashed white;
+      } 
+      .s15 {
+        background-image: url('https://d7hftxdivxxvm.cloudfront.net/?quality=80&resize_to=width&src=https%3A%2F%2Fartsy-media-uploads.s3.amazonaws.com%2FZ0vtkGuQMVS0RcK2Z5tFdQ%252Fswing%2Bdetail.jpg&width=450');
+        grid-column: 4;
+        grid-row: 5;
+        border-radius: 10px;
+        border: 4px dashed white;
+      } 
+
+      .s16 {
+        background-image: url(' ');
+        grid-column: 2;
+        grid-row: 5;
+        border-radius: 10px;
+        border: 4px dashed white;
+      }
+      .s17 {
+        background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa1liNEEH8PBouO89Zhm5E8c_NKMKRGppFPQ&s ');
+        grid-column: 3;
+        grid-row: 4 /span 2;
+        border-radius: 10px;
+        border: 4px dashed white;
+      } 
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>GALLERIA.</h1>
+      <div>START SLIDESHOW</div>
+    </header>
+
+    <main class="gallery">
+      <div class="cell s1"><h3>STARRY NIGHT</h3><p>Vincent van Gogh</p></div>
+      <div class="cell s2"><h3>GIRL WITH A PEARL EARRING</h3><p>Johannes Vermeer</p></div>
+      <div class="cell s3"><h3>Guernica</h3><p>Pablo Picasso</p></div>
+      <div class="cell s4"><h3>Penitent Magdalene</h3><p>Artemisia Gentileschi</p></div>
+
+      <div class="cell s5"><h3>The Storm on the Sea of Galilee</h3><p>Rembrandt</p></div>
+      <div class="cell s10"><h3>The Great Wave off Kanagawa</h3><p>Hokusai</p></div>
+      <div class="cell s7"><h3>Self-Portrait</h3><p>Vincent van Gogh</p></div>
+      <div class="cell s8"><h3>The Sleeping Gypsy</h3><p>Henri Rousseau</p></div>
+
+       <div class="cell s9"><h3>Lady with an Ermine</h3><p>Leonardo da Vinci</p></div>
+       <div class="cell s12"><h3>The Night Café</h3><p>Vincent van Gogh</p></div>
+      <div class="cell s17"><h3>Mona Lisa</h3><p>Leonardo da Vinci</p></div>  
+      
+       <div class="cell s11"><h3>The Basket of Apples</h3><p>Paul Cézanne</p></div>
+       <div class="cell s14"><h3>The Boy in the Red Vest</h3><p>Edward Hopper</p></div>
+
+   
+     
+     <div class="cell s13"><h3>Arnolfini Portrait</h3><p>Jan van Eyck</p></div>
+      <div class="cell s15"><h3>The Swing</h3><p>Jean-Honoré Fragonard</p></div> 
+
+      <div class="cell s16"></div> 
+    </main>
+  </body>
+</html>

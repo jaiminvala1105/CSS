@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0%;
+        padding: 0%;
+        box-sizing: border-box;
+      }
+      body {
+        background-color: black;
+        padding: 20px;
+      }
+      .main {
+        width: 100%;
+        height: 94vh;
+        display: grid;
+        grid-template-columns: repeat(4, auto);
+        grid-template-rows: repeat(5, auto);
+        background-color: rgb(249, 249, 249);
+        border-radius: 20px;
+        gap: 5px;
+      }
+      .box {
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      h1 {
+        display: inline-block;
+        background-color: rgb(0, 0, 0, 0.5);
+        padding: 30px;
+        border-radius: 20px;
+        font-size: 130px;
+        width: 80%;
+        color: white;
+      }
+      h2 {
+        display: inline-block;
+        background-color: rgb(0, 0, 0, 0.5);
+        padding: 30px;
+        color: white;
+        border-radius: 20px;
+        width: 70%;
+      }
+      #box1 {
+        grid-column: 1/2;
+        grid-row: 1/2;
+        background-image: url(https://images.pexels.com/photos/841130/pexels-photo-841130.jpeg);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        border-top-left-radius: 20px;
+        border-radius: 10px;
+      }
+      #box2 {
+        grid-column: 2 / span 2;
+        grid-row: 1/5;
+        background-image: url(https://images.pexels.com/photos/1954524/pexels-photo-1954524.jpeg);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+         border-radius: 10px;
+      }
+      #box3 {
+        grid-column: 4/5;
+        grid-row: 1/2;
+        background-image: url(https://images.pexels.com/photos/949126/pexels-photo-949126.jpeg);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        border-top-right-radius: 20px;
+         border-radius: 10px;
+      }
+      #box4 {
+        grid-column: 1;
+        grid-row: 2/-1;
+        background-image: url(https://images.pexels.com/photos/4752861/pexels-photo-4752861.jpeg);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+         border-radius: 10px;
+      }
+
+      #box5 {
+        grid-column: 2/3;
+        grid-row: 5/6;
+        background-image: url(https://images.pexels.com/photos/4195401/pexels-photo-4195401.jpeg);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+         border-radius: 10px;
+      }
+      #box6 {
+        grid-column: 3/4;
+        grid-row: 5/6;
+        background-image: url(https://images.pexels.com/photos/7801364/pexels-photo-7801364.jpeg);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+         border-radius: 10px;
+      }
+      #box7 {
+        grid-column: 4/5;
+        grid-row: 2/-1;
+         border-radius: 10px;
+      }
+      .form{
+        width: 100%;
+        height: 100%;
+        background-color: #222;
+         border-radius: 10px;
+      }
+      .para{
+        margin: 40px 20px 40px 20px;
+        padding: 18px 5px 18px 5px;
+        background-color: rgba(148, 141, 141, 0.5);
+        border-radius: 10px;
+        font-size: 30px;
+        font-weight: 600;
+        color: black;
+      }
+      #user{
+        width: 80%;
+        padding: 15px 10px 15px 10px;
+        border-radius: 10px;
+      }
+      #email{
+        width: 80%;
+        padding: 15px 10px 15px 10px;
+        border-radius: 10px;
+      }
+      #message{
+        width: 80%;
+        padding: 15px 10px 15px 10px;
+        border-radius: 10px;
+      }
+      #submit{
+        width: 20%;
+        padding: 15px 10px 15px 10px;
+        border-radius: 10px;
+        background-color: aqua;
+        color:black;
+        border: none;
+        outline: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main">
+      <div class="box" id="box1"><h2>Weight Traning</h2></div>
+      <div class="box" id="box2"><h1>Fitness</h1></div>
+      <div class="box" id="box3"><h2>Traning Programs</h2></div>
+      <div class="box" id="box4"><h2>Agility Traning</h2></div>
+      <div class="box" id="box5"><h2>Goal Setting</h2></div>
+      <div class="box" id="box6"><h2>Get Started</h2></div>
+      
+      <div class="box" id="box7">
+        <div class="form">
+            <p class="para">Register Here </p>
+            <input type="text" id="user" name="user" placeholder="Name"><br><br><br>
+            <input type="email" id="email" name="email" placeholder="Email Address"><br><br><br>
+            <textarea name="message" id="message" placeholder="Message..."></textarea><br><br><br>
+            <input type="submit" id="submit">
+        </div>
+      </div>
+      
+    </div>
+  </body>
+</html>

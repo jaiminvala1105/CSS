@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>child selector</title>
+    <style>
+        div>p{
+            background-color: yellow;
+            color: blue;
+        }
+        div>section{
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <h1>2.2 child selector</h1>
+    <div>
+        <h1>heading 1</h1>
+        <p>paragraph 1</p>
+        <p>paragraph 2</p>
+        <article>
+            <h1>heading 2</h1>
+            <p>paragraph 3</p>
+        </article>
+        <section>
+            <h1>heading 3</h1>
+            <main>
+                <h1>heading 4</h1>
+            </main>
+            <p>paragraph 4</p>
+        </section>
+        <p>paragraph 5</p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .rainbow{
+            width: 400px;
+            height: 400px;
+            border: 1px solid salmon;
+            margin: 50px auto;
+            border-radius: 50%;
+            animation: squaretocircle 2s linear infinite,color-change 2s linear infinite;
+
+        }
+        @keyframes squaretocircle {
+            0%{
+                border-radius: 10%;
+            }
+            25%{
+                border-radius: 20%;
+            }
+            50%{
+                border-radius: 30%;
+            }
+            75%{
+                border-radius: 40%;
+            }
+            100%{
+                border-radius: 50%;
+            }
+            75%{
+            }
+            90%{
+            }
+        }
+        @keyframes color-change {
+            0%{
+                background-color: violet;
+            }
+            25%{
+                background-color: indigo;
+            }
+            50%{
+                background-color: green;
+            }
+            75%{
+                background-color: yellow;
+            }
+            100%{
+                background-color: red;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="rainbow"></div>
+</body>
+</html>

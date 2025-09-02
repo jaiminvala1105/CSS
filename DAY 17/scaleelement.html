@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      .rectangle1{
+        width: 300px;
+        height: 100px;
+        background-color: cadetblue;
+        margin: 50px auto;
+        font-size: 30px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+
+      }
+       .rectangle2{
+        width: 300px;
+        height: 100px;
+        background-color: cadetblue;
+        margin: 50px auto;
+        font-size: 30px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+
+      }
+      
+      #rect1{
+        transition: all 1s linear;
+      }
+      #rect2{
+        transition: all 10s steps(10);
+      }
+      .rectangle1:hover{
+        transform: scaleX(3);
+      }
+    </style>
+</head>
+<body>
+    <div class="rectangle1" id="rect1"></div>
+    <div class="rectangle2" id="rect2"></div>
+</body>
+</html>

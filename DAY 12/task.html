@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Double:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <style>
+    *{
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    #parent-section {
+      width: 100%;
+      height: 100vh;
+      
+    }
+    #main-section {
+      width: 100%;
+      height: 72px;
+      box-shadow: 0px 3px 3px #ddd;
+    }
+    header {
+      width: 100%;
+      height: 72px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0px 80px;
+    }
+    #logo {
+      width: 15%;
+      height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    img{
+      width: 90%;
+      height: 70px;
+    }
+    nav{
+      width: 65%;
+      height: 72px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0px 20px;
+    }
+    ul {
+      width: 90%;
+      height: 100%;
+      display: flex;
+      justify-content: space-evenly;
+      align-items: center;
+    }
+    ul li {
+      
+      list-style: none;
+      text-transform: uppercase;
+      
+    }
+    ul li a {
+      text-decoration: none;
+      color: black;
+    }
+  a:hover{
+    color:cadetblue;
+  }
+  button{
+    width: 10%;
+    height: 40px;
+    border: none;
+    border-radius: 5px;
+    background-color: #014fbd;
+    color: white;
+    cursor: pointer;
+  }
+    h2{
+      text-align: center;
+      margin: 20px 0;
+      font-weight: 700;
+      font-size: 40px;
+      color: #1D1A4E;
+    }
+    p{
+      color: black;
+      text-align: center;
+    }
+    main {
+      width: 90vw;
+      height: 500px;
+      margin: 10px auto;
+      display: flex;
+      flex-wrap: wrap;
+      padding: 20px;
+      align-items: center;
+      border: 2px solid #ddd;
+      justify-content: space-evenly;
+      align-content: space-between;
+    }
+    article {
+      width: 45%;
+      height: 220px;
+      background-color: lightblue;
+      border: 1px solid red;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+  </style>
+</head>
+<body>
+  <section id="parent-section">
+    <section id="main-section">
+      <header>
+        <aside id="logo">
+          <img src="https://inextrix.com/wp-content/uploads/2021/09/Inextrix_New_logo-1.png" alt="">
+        </aside>
+        <nav>
+          <ul>
+            <li><a href="">Services</a></li>
+            <li><a href="">Soultions</a></li>
+            <li><a href="">Our product</a></li>
+            <li><a href="">hire developer</a></li>
+            <li><a href="">about</a></li>
+          </ul>
+          <button>Let's talk</button>
+        </nav>
+      </header>
+    </section>
+    <h2>Our Offerings</h2>
+    <p>Our subject matter experts and technical specialists ensure to give you the benefit of transformative technologies, impressive scale, and supersonic speed.</p>
+    <main>
+      <article id="article1">box-1</article>
+      <article id="article1">box-2</article>
+      <article id="article1">box-3</article>
+      <article id="article1">box-4</article>
+    </main>
+  </section>
+</body>
+</html>

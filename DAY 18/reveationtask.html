@@ -1,0 +1,177 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            width: 100%;
+            background-color: white;
+            overflow: hidden;
+            display: flex;
+            /* text-align: center;
+            align-content: center; */
+        }
+        h1{
+            text-align: center;
+            font-size: 50px;
+        }
+        .main1{
+            display: flex;
+            display: inline-block;
+            animation: scrollingimg 15s ease infinite;
+        }
+        .main2{
+            /* display: flex; */
+            animation: scrollingphoto 15s ease  infinite;
+        }
+        @keyframes scrollingimg {
+            from{
+                transform: translate(-100%);
+            }
+            to{
+                transform: translate(0%);
+            }
+        }
+        @keyframes scrollingphoto {
+            from{
+                transform: translate(0%);
+            }
+            to{
+                transform: translate(-100%);
+            }
+        }
+         img{
+            width: 200px;    
+        }
+    </style>
+</head>
+<body>
+    <h1>Trusted by Industry Leaders</h1>
+    <div class="container">
+       <div class="parent">
+            <div class="main1">
+            <img src="../assets/NB.jpg" alt="">
+            <img src="../assets/vitro.svg" alt="">
+            <img src="../assets/olas.svg" alt="">
+            <img src="../assets/XO.svg" alt="">
+            <img src="../assets/P5.svg" alt="">
+            <img src="../assets/DH.svg" alt="">
+            </div>
+            <div class="main2">
+                <img src="../assets/SA.svg" alt="">
+                <img src="../assets/mds.svg" alt="">
+                <img src="../assets/gift.svg" alt="">
+                <img src="../assets/NOOD.svg" alt="">
+            </div>
+       </div>
+    </div>
+</body>
+</html> -->
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seamless Logo Slider</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: sans-serif;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.5rem;
+      margin: 50px 0;
+      color: #333;
+    }
+
+    .logos {
+      overflow: hidden;
+      position: relative;
+      width: 100%;
+      background: #fff;
+      padding: 20px 0;
+    }
+
+    .logos-main {
+      display: flex;
+      justify-content: space-around;
+      gap: 25px;
+    }
+
+    #ulogo {
+      animation: righttoleft 3s linear infinite;
+      margin-bottom: 30px;
+    }
+
+    #blogo {
+      animation: lefttoright 30s linear infinite;
+    }
+
+    .logos-main img {
+      width: 300px;
+      height: auto;
+    }
+
+    @keyframes righttoleft {
+      from {
+        transform: translateX(0%);
+      }
+      to {
+        transform: translateX(-50%);
+      }
+    }
+
+    @keyframes lefttoright {
+      from {
+        transform: translateX(-25%);
+      }
+      to {
+        transform: translateX(0);
+      }
+    }
+  </style>
+</head>
+<body>
+  <section>
+    <h1>Trusted by Industry Leaders</h1>
+    <div class="logos">
+      
+      <div class="logos-main" id="ulogo">
+            <img src="../assets/NB.jpg" alt="">
+            <img src="../assets/vitro.svg" alt="">
+            <img src="../assets/olas.svg" alt="">
+            <img src="../assets/XO.svg" alt="">
+            <img src="../assets/P5.svg" alt="">
+            <img src="../assets/DH.svg" alt="">
+            <img src="../assets/NB.jpg" alt="">
+            <img src="../assets/vitro.svg" alt="">
+            <img src="../assets/olas.svg" alt="">
+            <img src="../assets/XO.svg" alt="">
+            <img src="../assets/P5.svg" alt="">
+            <img src="../assets/DH.svg" alt="">
+      </div>
+
+      <div class="logos-main" id="blogo">
+                <img src="../assets/SA.svg" alt="">
+                <img src="../assets/mds.svg" alt="">
+                <img src="../assets/gift.svg" alt="">
+                <img src="../assets/NOOD.svg" alt="">
+                <img src="../assets/SA.svg" alt="">
+                <img src="../assets/mds.svg" alt="">
+                <img src="../assets/gift.svg" alt="">
+                <img src="../assets/NOOD.svg" alt="">
+      </div>
+
+    </div>
+  </section>
+</body>
+</html> 

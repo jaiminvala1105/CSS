@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Border Properties</title>
+<style>
+    body {
+        background-color: black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        font-family: Arial, sans-serif;
+        color: white;
+    }
+
+    .container {
+        display: grid;
+        grid-template-columns: 250px 250px;
+        grid-template-rows: 180px 180px;
+        row-gap: 30px;
+        column-gap: 30px;
+        position: relative;
+    }
+
+    .box {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: bold;
+        font-size: 24px;
+        box-sizing: border-box;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+  
+    .box1 {
+        background-image: url(./harry.jpg);
+        background-color: green;
+        border-top: 4px groove rgba(255, 255, 255, 0.6);
+        border-right: 4px inset rgba(128, 128, 128, 0.6);
+        border-bottom: 4px dotted rgba(255, 255, 255, 0.6);
+        border-left: 4px solid rgba(255, 255, 255, 0.6);
+        border-bottom-left-radius: 30px;
+    }
+
+ 
+    .box2 {
+        background-image: url(./hogwards.jpg);
+        background-color: #8b0033;
+        border-right: 4px solid rgba(255, 255, 255, 0.6);
+        border-bottom: 4px dotted rgba(255, 255, 255, 0.6);
+        border-left: 4px solid rgba(128, 128, 128, 0.6);
+        border-top:none; /* No top border */
+        border-top-right-radius: 30px;
+    }
+
+   
+    .box3 {
+        background-image: url(./hogwardtrain.jpg);
+        background-color: #005b96;
+        border-top: 4px double rgba(255, 255, 255, 0.6);
+        border-right: 4px solid rgba(255, 255, 255, 0.6);
+        border-bottom: 4px dotted rgba(255, 255, 255, 0.6);
+        border-left: 4px solid rgba(128, 128, 128, 0.6);
+        border-bottom-right-radius: 30px;
+    
+    }
+
+   
+    .box4 {
+        background-image: url(./voldemort.jpg);
+    background-color: #8b0033;
+    border-right: 4px solid rgba(255, 255, 255, 0.6);
+    border-bottom: 4px double rgba(255, 255, 255, 0.6);
+    border-left: 4px solid rgba(128, 128, 128, 0.6);
+    border-top: none; /* No top border */
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 30px; 
+    
+}
+
+   
+    .center {
+          box-sizing: border-box;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+
+        
+        background-image: url(./griffindor.jpg);
+        position: absolute;
+        top: calc(50% + 15px);
+        left: calc(50% + 15px);
+        transform: translate(-50%, -50%);
+        background-color: black;
+        border: 3px solid rgba(255, 255, 255, 0.8);
+        border-radius: 50%;
+        width: 120px;
+        height: 120px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: bold;
+        text-align: center;
+        font-size: 18px;
+        z-index: 3;
+    }
+
+  
+    .h-line-left, .h-line-right {
+        position: absolute;
+        top: calc(50% + 15px);
+        height: 0;
+        border-top: 4px dotted rgba(255, 255, 255, 0.6);
+        z-index: 1;
+    }
+    .h-line-left {
+        left: 0;
+        width: calc(50% - 75px);
+    }
+    .h-line-right {
+        right: 0;
+        width: calc(50% - 75px);
+    }
+
+
+    .v-line-top, .v-line-bottom {
+        position: absolute;
+        left: calc(50% + 15px);
+        width: 0;
+        border-left: 4px solid rgba(128, 128, 128, 0.6);
+        z-index: 1;
+    }
+    .v-line-top {
+        top: 0;
+        height: calc(50% - 75px);
+    }
+    .v-line-bottom {
+        bottom: 0;
+        height: calc(50% - 75px);
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="box box1" style="background-image: url(./harry.jpg);"></div>
+    <div class="box box2" style="background-image: url(./hogwards.jpg);"></div>
+    <div class="box box3" style="background-image: url(./hogwardtrain.jpg);"></div>
+    <div class="box box4" style="background-image: url(./voldemort.jpg);"></div>
+
+    
+    <div class="h-line-left"></div>
+    <div class="h-line-right"></div>
+
+    
+    <div class="v-line-top"></div>
+    <div class="v-line-bottom"></div>
+
+ 
+    <div class="center"><br></div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div[class|="top"]{
+            width: 100px;
+            height: 100px;
+            border: 1px solid green;
+        }
+        div[class~="left"]{
+            width: 100px;
+            height: 100px;
+            background-color: aqua;
+            color: wheat;
+            border: 1px solid blue;
+        }
+        div[class*="tom"]{
+            width: 100px;
+            height: 100px;
+            border: 1px solid rgb(9, 243, 87);
+        }
+        div[class^="top"]{
+            width: 100px;
+            height: 100px;
+            border: 1px solid yellow;
+        }
+    </style>
+</head>
+<body>
+    <div class="main"></div><hr>
+    <div class="left right">1</div>
+    <div class="right left">2</div>
+    <div class="left">3</div>
+    <div class="right">4</div>
+</body>
+</html>

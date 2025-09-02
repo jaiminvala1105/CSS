@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Shapes with Transform</title>
+  <style>
+    * {
+      margin: 0px;
+      padding: 0px;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+      background-color: darkgray;
+    }
+    h1 {
+      margin-bottom: 40px;
+      text-align: center;
+      color: blue;
+      background-color: bisque;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 60px;
+      justify-items: center;
+    }
+    .shape {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: black;
+      font-weight: bold;
+    }
+    /* Shapes */
+    .square {
+      width: 100px;
+      height: 100px;
+      background: aqua;
+    }
+    .rectangle {
+      width: 160px;
+      height: 100px;
+      background: cadetblue;
+    }
+    .circle {
+      width: 120px;
+      height: 120px;
+      background: green;
+      border-radius: 50%;
+    }
+    .rhombus {
+      width: 100px;
+      height: 120px;
+      background: lightskyblue;
+      transform: rotate(45deg);
+    }
+    .ellipse {
+      width: 200px;
+      height: 140px;
+      background: lightseagreen;
+      border-radius: 50%;
+    }
+    .triangle {
+      width: 0;
+      height: 0;
+      border-left: 60px solid transparent;
+      border-right: 60px solid transparent;
+      border-bottom: 100px solid navajowhite;
+      background: none;
+      position: relative;
+    }
+    
+    .triangle span {
+      font-weight: bold;
+    }
+    .parallelogram {
+      width: 150px;
+      height: 100px;
+      background: crimson;
+      transform: skew(20deg);
+    }
+    .trapezoid {
+      width: 200px;
+      border-bottom: 100px solid orangered;
+      border-left: 40px solid transparent;
+      border-right: 40px solid transparent;
+      height: 0;
+      background: none;
+      position: relative;
+    }
+    .trapezoid span {
+      position: absolute;
+      top: 30px;
+      left: 15px;
+      font-weight: bold;
+    }
+    
+  </style>
+</head>
+<body>
+  <h1>CSS SHAPES</h1>
+  <div class="container">
+    <div class="shape square">SQUARE</div>
+    <div class="shape rectangle">RECTANGLE</div>
+    <div class="shape circle">CIRCLE</div>
+    <div class="shape rhombus"><span style="transform:rotate(-45deg)">RHOMBUS</span></div>
+    <div class="shape ellipse">ELLIPSE</div>
+    <div class="shape triangle"><span>TRIANGLE</span></div>
+    <div class="shape parallelogram"><span style="transform:skew(-20deg)">PARALLELOGRAM</span></div>
+    <div class="shape trapezoid"><span>TRAPEZOID</span></div> 
+  </div>
+</body>
+</html>

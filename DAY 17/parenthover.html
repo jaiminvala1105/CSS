@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        .parent{
+            width: 400px;
+            height: 800px;
+            margin: 50px auto;
+            position: absolute;
+            border: 1px solid black;
+
+        }
+        .child{
+            background-color: teal;
+            height: 200px;
+            width: 200px;
+            margin: 18px;
+
+        }
+        #child1{
+            margin: 30px 20px;
+            background-color: yellow;
+
+        }
+        #child2{
+            margin: 20px 30px;
+        }
+        .parent:hover #child1{
+            transform: translate(20px,20px);
+            background-color: cadetblue;
+            z-index: -1;
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="child" id="child1"></div>
+        <div class="child" id="child2"></div>
+    </div>
+</body>
+</html>

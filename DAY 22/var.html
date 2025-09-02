@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>document</title>
+    <style>
+      :root {
+        --btn-color: rgb(39, 39, 189);
+        --hover-color: blue;
+        --text-size: 16px;
+        --hover-text-size: 18px;
+      }
+      * {
+        padding: 0px;
+        margin: 0px;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      header {
+        background: #222;
+        color: white;
+        padding: 20px 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      nav {
+        width: 50%;
+        display: flex;
+        justify-content: space-evenly;
+        gap: 15px;
+        margin: 15px 0px;
+      }
+
+      a {
+        text-decoration: none;
+        background-color: var(--btn-color);
+        color: white;
+        padding: 10px 20px;
+        border-radius: 5px;
+        transition: all 0.3s linear;
+        font-size: var(--text-size);
+      }
+      a:hover {
+        background-color: var(--hover-color);
+        font-size: var(--hover-text-size);
+      }
+
+      .middle {
+        height: 542px;
+        background-image: url(https://cdn.marvel.com/content/2x/MLou2_Payoff_1-Sht_Online_DOM_v7_Sm.jpg);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        font-size: 32px;
+        font-weight: bold;
+        text-shadow: 2px 2px 5px black;
+      }
+
+      footer {
+        background: #222;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .copyright {
+        width: 30%;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Marval Superheros</h1>
+      <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+      </nav>
+    </header>
+    <section class="middle"></section>
+    <footer>
+      <div class="copyright">
+        <p>© Marval Website</p>
+      </div>
+      <a herf="">Connect With Us</a>
+      <a herf="">Reach Out</a>
+      <a herf="">Suggestions</a>
+    </footer>
+  </body>
+</html>

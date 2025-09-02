@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            text-align: center;
+        }
+        .box{
+            width: 200px;
+            height: 200px;
+            background-color: salmon;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 20px auto;
+            font-size: 25px;
+            animation: colorchange 2s linear;
+        }
+        .none{
+            animation-fill-mode: none;
+        }
+        .forwards{
+            animation-fill-mode: forwards;
+        }
+        .backwards{
+            animation-fill-mode: backwards;
+        }
+        .both{
+            animation-fill-mode: both;
+        }
+        @keyframes colorchange {
+            from{
+                background-color: salmon;
+            }
+            to{
+                background-color: teal;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Animations fill mode demo</h1>
+    <div class="container">
+        <div class="box none">none</div>
+        <div class="box forwards">forwards</div>
+        <div class="box backwards">backwards</div>
+        <div class="box both">both</div>
+    </div>
+</body>
+</html>

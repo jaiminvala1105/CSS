@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            text-align: center;
+            font-size: 45px;
+            padding: 30px;
+        }
+        .container{
+            width: 800px;
+            height: 400px;
+            border-bottom: 10px solid black;
+            margin: 50px auto;
+            margin-bottom: 0px;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: end;
+        }
+        .line{
+            width: 800px;
+            border: 1px soild salmon;
+            margin: 0px auto;
+        }
+        .box{
+            width: 100px;
+            height: 100px;
+            background-color: teal;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 30px;
+            border-radius: 50%;
+            animation: jumpingballs 2s linear infinite;
+        }
+        #box1{
+            animation-direction: normal;
+        }
+        #box2{
+            animation-direction: reverse;
+        }
+        #box3{
+            animation-direction: alternate;
+        }
+        #box4{
+            animation-direction: alternate-reverse;
+        }
+        @keyframes jumpingballs {
+            from{
+                transform: translateY(0px);
+            }
+            to{
+                transform: translateY(-350px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Animation direction demo</h1>
+    <div class="container">
+        <div class="box" id="box1">1</div>
+        <div class="box" id="box2">2</div>
+        <div class="box" id="box3">3</div>
+        <div class="box" id="box4">4</div>
+    </div>
+    <div class="line"></div>
+</body>
+</html>

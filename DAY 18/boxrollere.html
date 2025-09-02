@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            width: 400px;
+            height: 400px;
+            background-color: red;
+            margin: 200px auto;
+            animation: rotatebox 4s linear infinite;
+        }
+        .ball{
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background-color: royalblue;
+            transform: translate(-50px,-100px);
+            animation: rollerball 5s linear infinite;
+        }
+        @keyframes rollerball {
+            0%{
+                transform: translate(-50px,-100px);
+            }
+            25%{
+                transform: translate(400px,-100px);
+                background-color: seagreen;
+            }
+            50%{
+                transform: translate(400px,400px);
+                background-color: darkcyan;
+            }
+            75%{
+                transform: translate(-100px,400px);
+                background-color: salmon;
+            }
+            100%{
+                transform: translate(-100px,-100px);
+                background-color: wheat;
+            }
+        }
+        @keyframes rotatebox {
+            from{
+                transform: rotate(0deg);
+            }
+            to{
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <div class="ball"></div>
+    </div>
+</body>
+</html>

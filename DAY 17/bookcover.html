@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *
+        {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .book{
+            width: 100%;
+            height: 100vh;
+            background-color: wheat;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            perspective: 2000px;
+        }
+        .front-page{
+            width: 30%;
+            height: 80vh;
+            background-color: teal;
+            position: absolute;
+            background-image: url(./harry-potter.jpg);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            transition: all 2s linear;
+            transform-origin: 0% 0%;
+        }
+        .back-page{
+            width: 30%;
+            height: 80vh;
+            background-color: blue;
+            background-image:url(./voldemort.jpg) ;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        .front-page:hover{
+            transform: rotateY(-180deg);
+        }
+    </style>
+</head>
+<body>
+    <div class="book">
+        <div class="front-page"></div>
+        <div class="back-page"></div>
+    </div>
+</body>
+</html>

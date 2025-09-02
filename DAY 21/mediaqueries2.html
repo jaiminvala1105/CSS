@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+
+        }
+        header{
+            width: 100%;
+            height: 10vh;
+            background-color: lightblue;
+        }
+        ul{
+            display: flex;
+            list-style: none;
+            justify-content: space-around;
+            align-items: center;      
+            height: 100%;
+        }
+        li{
+            font-size: 1.5rem;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 5px;
+
+        }
+        @media screen and (min-width:320px) and (max-width:720px){
+            header{
+                background-color: red;
+            }
+            ul{
+                flex-direction: column;
+                height: auto;
+                padding: 10px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Services</li>
+            <li>Contact</li>
+            <li>login</li>
+        </ul>
+    </header>
+</body>
+</html>
